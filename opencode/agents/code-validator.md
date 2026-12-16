@@ -1,7 +1,7 @@
 ---
 description: Runs focused read-only tests, builds, lint, or type checks and reports reproducible evidence.
 mode: subagent
-model: openai/gpt-5.4-mini
+model: openai/gpt-6.1-terra
 variant: low
 permission:
   edit: deny

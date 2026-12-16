@@ -1,6 +1,8 @@
 # OpenCode Subagent Routing
 
-Delegate bounded work when a specialized subagent reduces parent context or provides useful separation of responsibility. The parent retains scope, architectural decisions, integration, and the final outcome. Do not delegate trivial conversation, a single known-line edit, or one short factual command.
+Use GPT-6.3 Astra for orchestration. Delegate repository work by default to the GPT-6.1 Terra roles below. Route independent reviews to `code-reviewer` (GPT-6.3 Astra with low reasoning). Preserve each role’s configured model and effort.
+
+The parent retains scope, architectural decisions, integration, and the final outcome. Do not delegate trivial conversation, a single known-line edit, or one short factual command.
 
 Use native OpenCode `task` delegation. Start independent tasks in parallel when their repository boundaries do not overlap. Give every task a precise objective, expected report, and explicit file ownership for write tasks. Agents share the workspace and must preserve unrelated or concurrent changes. Do not duplicate delegated work in the parent.
 
