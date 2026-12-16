@@ -1,6 +1,6 @@
 # OpenCode Subagent Routing
 
-Use GPT-6.3 Astra for orchestration. Delegate repository work by default to the GPT-6.1 Terra roles below. Route independent reviews to `code-reviewer` (GPT-6.3 Astra with low reasoning). Preserve each role’s configured model and effort.
+Use GPT-6.3 Astra with medium reasoning for orchestration. Delegate repository work by default to the GPT-6.1 Terra roles below. Route independent reviews to `code-reviewer` (GPT-6.3 Astra with low reasoning). Preserve each role’s configured model and effort.
 
 The parent retains scope, architectural decisions, integration, and the final outcome. Do not delegate trivial conversation, a single known-line edit, or one short factual command.
 

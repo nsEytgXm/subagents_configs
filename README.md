@@ -17,8 +17,8 @@ rules for Codex and OpenCode. It contains no credentials or project data.
 
 After installing the roles, run `/path/to/subagents_configs/astra.sh codex`
 or `/path/to/subagents_configs/astra.sh opencode` from your project.
-The launcher selects GPT-6.3 Astra for the parent session only. In a desktop
-client, select GPT-6.3 Astra manually. Your provider must expose both models.
+The launcher selects GPT-6.3 Astra with medium reasoning for the parent session only. In a desktop
+client, select GPT-6.3 Astra and medium reasoning manually. Your provider must expose both models.
 The reviewer uses Astra with low reasoning for a lightweight review.
 
 ## Subagent catalog
