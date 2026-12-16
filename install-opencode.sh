@@ -36,7 +36,8 @@ except (FileNotFoundError, json.JSONDecodeError):
 sources = sorted((src / "opencode" / "agents").glob("*.md"))
 for path in sources:
     text = path.read_text()
-    if not text.startswith("---\n") or "\nmode: subagent\n" not in text:
+    mode = "primary" if path.name == "astra.md" else "subagent"
+    if not text.startswith("---\n") or f"\nmode: {mode}\n" not in text:
         raise SystemExit(f"error: invalid OpenCode agent frontmatter: {path}")
 print("OpenCode agent validation passed")
 

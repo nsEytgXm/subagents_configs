@@ -13,18 +13,26 @@ rules for Codex and OpenCode. It contains no credentials or project data.
 - `install.sh` / `uninstall.sh` — guarded installer and remover for Codex.
 - `install-opencode.sh` / `uninstall-opencode.sh` — guarded installer and remover for OpenCode.
 
+## Start an Astra session
+
+After installing the roles, run `/path/to/subagents_configs/astra.sh codex`
+or `/path/to/subagents_configs/astra.sh opencode` from your project.
+The launcher selects GPT-6.3 Astra with medium reasoning for the parent session only. In a desktop
+client, select GPT-6.3 Astra and medium reasoning manually. Your provider must expose both models.
+The reviewer uses Astra with low reasoning for a lightweight review.
+
 ## Subagent catalog
 
 Use the exact agent name when delegating work.
 
 | Agent | Model / effort | Primary responsibility |
 | --- | --- | --- |
-| `code-explorer` | GPT-6 Luna / xhigh | Read-only repository discovery and decision-ready findings. |
-| `quick-implementer` | GPT-6 Luna / xhigh | Small, well-scoped one- or two-file changes with focused checks. |
-| `implementer` | GPT-6 Luna / xhigh | Features and bug fixes, including targeted unit tests. |
-| `code-validator` | GPT-5.4 Mini / low | Read-only, focused test, build, lint, or type-check verification. |
-| `code-reviewer` | GPT-6.1 Sol / low | Read-only review for high-risk, public-API, or difficult changes. |
-| `commit-pusher` | GPT-6 Luna / xhigh | Intentional staging, conventional commit, and push—only on explicit request. |
+| `code-explorer` | GPT-6.1 Terra / low | Read-only repository discovery and decision-ready findings. |
+| `quick-implementer` | GPT-6.1 Terra / low | Small, well-scoped one- or two-file changes with focused checks. |
+| `implementer` | GPT-6.1 Terra / low | Features and bug fixes, including targeted unit tests. |
+| `code-validator` | GPT-6.1 Terra / low | Read-only, focused test, build, lint, or type-check verification. |
+| `code-reviewer` | GPT-6.3 Astra / low | Read-only review for high-risk, public-API, or difficult changes. |
+| `commit-pusher` | GPT-6.1 Terra / low | Intentional staging, conventional commit, and push—only on explicit request. |
 
 ## Orchestrator workflow
 
